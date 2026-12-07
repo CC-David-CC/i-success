@@ -319,6 +319,39 @@ step = [
   { say = "10 + 4 = 14.", fill = { sum = "14" } },
 ]
 
+[[skill.problem]]
+label = "generated"
+prompt = "7 + 3 = ?"
+answer = [{ name = "sum", label = "Sum", answer = "10" }]
+step = [{ say = "Start at 7 and count three more: 8, 9, 10.", fill = { sum = "10" } }]
+
+[[skill.problem]]
+label = "generated"
+prompt = "6 + 5 = ?"
+answer = [{ name = "sum", label = "Sum", answer = "11" }]
+step = [
+  { say = "Double 5 to make 10.", fill = {} },
+  { say = "6 is one more than 5. Add that extra 1 to make 11.", fill = { sum = "11" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "A tray holds 4 blue counters and 9 green counters. How many counters are on the tray?"
+answer = [{ name = "sum", label = "Counters", answer = "13" }]
+step = [
+  { say = "Start with the 9 green counters.", fill = {} },
+  { say = "Count on for the 4 blue counters: 10, 11, 12, 13.", fill = { sum = "13" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "12 + 6 = ?"
+answer = [{ name = "sum", label = "Sum", answer = "18" }]
+step = [
+  { say = "12 is 1 ten and 2 ones. Add 6 to the 2 ones to make 8 ones.", fill = {} },
+  { say = "Put 1 ten and 8 ones together. That makes 18.", fill = { sum = "18" } },
+]
+
 [[skill]]
 id = "g1-tens-ones"
 subject = "math"
@@ -338,6 +371,42 @@ step = [
   { say = "The right digit counts ones: 7 ones. 40 + 7 = 47.", fill = { ones = "7" } },
 ]
 
+[[skill.problem]]
+label = "generated"
+prompt = "Split 30 into tens and ones."
+answer = [
+  { name = "tens", label = "Tens", answer = "3" },
+  { name = "ones", label = "Ones", answer = "0" },
+]
+step = [{ say = "30 is 3 groups of ten with no extra ones.", fill = { tens = "3", ones = "0" } }]
+
+[[skill.problem]]
+label = "generated"
+prompt = "Build a number with 2 tens and 6 ones."
+answer = [{ name = "number", label = "Number", answer = "26" }]
+step = [
+  { say = "Two groups of ten make 20.", fill = {} },
+  { say = "Add the 6 ones: 20 + 6 = 26.", fill = { number = "26" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "A box holds 5 bundles of ten sticks and 3 loose sticks. How many sticks are in the box?"
+answer = [{ name = "number", label = "Sticks", answer = "53" }]
+step = [
+  { say = "Count the bundles by tens: 10, 20, 30, 40, 50.", fill = {} },
+  { say = "Add the 3 loose sticks to make 53.", fill = { number = "53" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "Which number has more tens, 62 or 49?"
+answer = [{ name = "number", label = "Number", answer = "62" }]
+step = [
+  { say = "62 has 6 tens. 49 has 4 tens.", fill = {} },
+  { say = "6 tens is more than 4 tens, so choose 62.", fill = { number = "62" } },
+]
+
 [[skill]]
 id = "g1-sub-20"
 subject = "math"
@@ -352,6 +421,39 @@ answer = [{ name = "diff", label = "Answer", answer = "7" }]
 step = [
   { say = "Go back to 10 first: 15 − 5 = 10. That uses 5 of the 8, so 3 are left.", fill = {} },
   { say = "10 − 3 = 7.", fill = { diff = "7" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "10 − 4 = ?"
+answer = [{ name = "diff", label = "Answer", answer = "6" }]
+step = [{ say = "Count back four from 10: 9, 8, 7, 6.", fill = { diff = "6" } }]
+
+[[skill.problem]]
+label = "generated"
+prompt = "There are 16 leaves in a pile. A gust blows 7 away. How many are left?"
+answer = [{ name = "diff", label = "Leaves", answer = "9" }]
+step = [
+  { say = "Take away 6 leaves first. That leaves 10.", fill = {} },
+  { say = "Take away one more to reach 7 gone. There are 9 left.", fill = { diff = "9" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "One bin has 13 blocks. Another has 8. How many more blocks does the first bin have?"
+answer = [{ name = "diff", label = "More blocks", answer = "5" }]
+step = [
+  { say = "Count up from 8 to 10. That takes 2.", fill = {} },
+  { say = "Count up from 10 to 13. That takes 3 more. The difference is 2 + 3 = 5.", fill = { diff = "5" } },
+]
+
+[[skill.problem]]
+label = "generated"
+prompt = "A cup started with 18 beads. Now it has 12. How many beads were taken out?"
+answer = [{ name = "diff", label = "Beads taken out", answer = "6" }]
+step = [
+  { say = "18 is 1 ten and 8 ones. 12 is 1 ten and 2 ones.", fill = {} },
+  { say = "Both have the same ten. The difference in ones is 8 − 2 = 6.", fill = { diff = "6" } },
 ]
 
 # Grade 2 -------------------------------------------------------------------------------------

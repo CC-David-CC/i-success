@@ -17,6 +17,8 @@ Last reviewed: 2026-11-13.
 | File | Origin | Licence |
 |---|---|---|
 | `apps/i-success-web/practice.png` | Screenshot of the browser practice window using the supplied curriculum and a synthetic answer | MIT OR Apache-2.0 |
+| `docs/webos-qa/s10-counting-reopened.png` | Galaxy S10+ capture of a reopened WebOS practice document with synthetic answers | MIT OR Apache-2.0 |
+| `docs/webos-qa/s10-signed-counting-reopened.png` | Galaxy S10+ capture of the assembled WebOS preview reopening a synthetic practice document from a disposable account | MIT OR Apache-2.0 |
 
 The WebGL build uses the fonts provided by egui. Its generated THIRD-PARTY-NOTICES.txt includes the dependency and embedded font notices from the selected Cargo packages.
 
